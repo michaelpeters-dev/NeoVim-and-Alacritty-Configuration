@@ -1,0 +1,76 @@
+# =========================================================
+# Alacritty Configuration — Clean Catppuccin Mocha
+# =========================================================
+
+# --- Theme ------------------------------------------------
+general.import = [
+  "~/.config/alacritty/repothemes/themes/catppuccin-mocha.toml"
+]
+
+# --- Environment ------------------------------------------
+[env]
+TERM = "xterm-256color"
+
+# --- Window -----------------------------------------------
+[window]
+padding.x = 10
+padding.y = 10
+
+decorations = "Buttonless"
+dynamic_padding = true
+
+# Full width + height (NOT macOS fullscreen)
+startup_mode = "Maximized"
+
+# Slight transparency
+opacity = 0.92
+
+# --- Mouse ------------------------------------------------
+[mouse]
+hide_when_typing = true
+
+# --- Font -------------------------------------------------
+[font]
+normal.family = "JetBrainsMono Nerd Font Mono"
+bold.family = "JetBrainsMono Nerd Font Mono"
+italic.family = "JetBrainsMono Nerd Font Mono"
+bold_italic.family = "JetBrainsMono Nerd Font Mono"
+
+size = 20
+
+# Classic spacing
+[font.offset]
+x = 0
+y = 1
+
+[font.glyph_offset]
+x = 0
+y = 0
+
+# --- Cursor -----------------------------------------------
+[cursor]
+style = "Block"
+unfocused_hollow = true
+
+# --- Keyboard ---------------------------------------------
+[keyboard]
+bindings = [
+  # Word navigation
+  { key = "Left",  mods = "Alt",     chars = "\u001bB" },
+  { key = "Right", mods = "Alt",     chars = "\u001bF" },
+
+  # macOS-style jumps
+  { key = "Left",  mods = "Command", chars = "\u001bOH" },
+  { key = "Right", mods = "Command", chars = "\u001bOF" },
+
+  # Delete line / word
+  { key = "Back",  mods = "Command", chars = "\u0015" },
+  { key = "Back",  mods = "Command", chars = "\u0017" },
+
+  # Toggle fullscreen (manual)
+  { key = "Return", mods = "Command|Shift", action = "ToggleFullscreen" }
+]
+
+# --- Colors -----------------------------------------------
+[colors]
+draw_bold_text_with_bright_colors = false
