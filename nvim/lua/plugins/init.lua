@@ -10,7 +10,7 @@ return {
 	"neovim/nvim-lspconfig",
 
 	-- =====================================================
-	-- Autocompletion (FIXED: LuaSnip, NOT vsnip)
+	-- Autocompletion
 	-- =====================================================
 	{
 		"hrsh7th/nvim-cmp",
@@ -20,7 +20,7 @@ return {
 			"hrsh7th/cmp-path",
 			"hrsh7th/cmp-cmdline",
 
-			-- 🔴 REMOVE vsnip, ADD LuaSnip
+			-- Snippets
 			"L3MON4D3/LuaSnip",
 			"saadparwaiz1/cmp_luasnip",
 			"rafamadriz/friendly-snippets",
